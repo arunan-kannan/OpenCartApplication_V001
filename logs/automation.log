@@ -1,0 +1,334 @@
+10:33:07.265 [main] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** started TC001_AccountRegistrationTest1 *****************
+10:33:07.292 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Clicked on my account link
+10:33:07.401 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> clicked on register link
+10:33:07.894 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Providing customer details
+10:33:09.188 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Validate the confirmation message
+10:33:09.188 [main] ERROR testCase.TC001_AccountRegistrationTest1 - Test Failed :(
+10:33:28.574 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\parameter.xml
+
+10:33:32.634 [main] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** started TC001_AccountRegistrationTest1 *****************
+10:33:32.651 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Clicked on my account link
+10:33:32.738 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> clicked on register link
+10:33:33.963 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Providing customer details
+10:33:35.381 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Validate the confirmation message
+10:33:35.383 [main] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** finished TC001_AccountRegistrationTest1 *****************
+10:36:08.909 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\paralleltest.xml
+
+10:36:11.420 [main] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** started TC001_AccountRegistrationTest1 *****************
+10:36:11.438 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Clicked on my account link
+10:36:11.599 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> clicked on register link
+10:36:12.139 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Providing customer details
+10:36:13.739 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Validate the confirmation message
+10:36:13.742 [main] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** finished TC001_AccountRegistrationTest1 *****************
+10:36:20.037 [main] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** started TC001_AccountRegistrationTest1 *****************
+10:36:20.037 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Clicked on my account link
+10:36:20.141 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> clicked on register link
+10:36:21.519 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Providing customer details
+10:36:22.831 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Validate the confirmation message
+10:36:22.831 [main] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** finished TC001_AccountRegistrationTest1 *****************
+10:36:25.259 [main] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** started TC001_AccountRegistrationTest1 *****************
+10:36:25.259 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Clicked on my account link
+10:36:25.367 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> clicked on register link
+10:36:25.931 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Providing customer details
+10:36:27.329 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Validate the confirmation message
+10:36:27.329 [main] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** finished TC001_AccountRegistrationTest1 *****************
+10:37:00.151 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\paralleltest.xml
+
+10:37:02.669 [main] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** started TC001_AccountRegistrationTest1 *****************
+10:37:02.682 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Clicked on my account link
+10:37:02.783 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> clicked on register link
+10:37:03.298 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Providing customer details
+10:37:04.750 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Validate the confirmation message
+10:37:04.752 [main] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** finished TC001_AccountRegistrationTest1 *****************
+10:37:13.068 [main] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** started TC001_AccountRegistrationTest1 *****************
+10:37:13.068 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Clicked on my account link
+10:37:13.194 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> clicked on register link
+10:37:13.689 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Providing customer details
+10:37:14.714 [main] INFO  testCase.TC001_AccountRegistrationTest1 - --> Validate the confirmation message
+10:37:14.714 [main] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** finished TC001_AccountRegistrationTest1 *****************
+10:39:17.105 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\paralleltest.xml
+
+10:39:20.201 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** started TC001_AccountRegistrationTest1 *****************
+10:39:20.236 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Clicked on my account link
+10:39:20.777 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> clicked on register link
+10:39:21.372 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Providing customer details
+10:39:22.939 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Validate the confirmation message
+10:39:22.944 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** finished TC001_AccountRegistrationTest1 *****************
+10:39:24.799 [TestNG-tests-3] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** started TC001_AccountRegistrationTest1 *****************
+10:39:24.799 [TestNG-tests-3] INFO  testCase.TC001_AccountRegistrationTest1 - --> Clicked on my account link
+10:39:24.932 [TestNG-tests-3] INFO  testCase.TC001_AccountRegistrationTest1 - --> clicked on register link
+10:39:25.510 [TestNG-tests-3] INFO  testCase.TC001_AccountRegistrationTest1 - --> Providing customer details
+10:39:26.565 [TestNG-tests-3] INFO  testCase.TC001_AccountRegistrationTest1 - --> Validate the confirmation message
+10:39:26.565 [TestNG-tests-3] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** finished TC001_AccountRegistrationTest1 *****************
+10:52:05.853 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\paralleltest.xml
+
+10:52:10.154 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** started TC001_AccountRegistrationTest1 *****************
+10:52:10.185 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Clicked on my account link
+10:52:10.479 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> clicked on register link
+10:52:10.999 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Providing customer details
+10:52:12.782 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Validate the confirmation message
+10:52:12.787 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** finished TC001_AccountRegistrationTest1 *****************
+10:52:14.833 [TestNG-tests-3] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** started TC001_AccountRegistrationTest1 *****************
+10:52:14.833 [TestNG-tests-3] INFO  testCase.TC001_AccountRegistrationTest1 - --> Clicked on my account link
+10:52:14.966 [TestNG-tests-3] INFO  testCase.TC001_AccountRegistrationTest1 - --> clicked on register link
+10:52:15.656 [TestNG-tests-3] INFO  testCase.TC001_AccountRegistrationTest1 - --> Providing customer details
+10:52:16.869 [TestNG-tests-3] INFO  testCase.TC001_AccountRegistrationTest1 - --> Validate the confirmation message
+10:52:16.869 [TestNG-tests-3] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** finished TC001_AccountRegistrationTest1 *****************
+11:27:36.492 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+11:27:36.497 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:27:36.499 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:27:36.499 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:27:36.499 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:27:36.499 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:27:36.500 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:27:36.500 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:27:36.506 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+11:27:36.518 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 12 ms.
+11:27:36.519 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:27:36.519 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:27:36.520 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:27:36.520 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:27:36.520 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:27:36.520 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:27:36.523 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:27:36.523 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:27:36.523 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:27:36.523 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:27:36.527 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:27:36.527 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:27:36.527 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:27:36.527 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:27:36.528 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:27:36.529 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:27:36.531 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:27:36.531 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:27:36.531 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:27:36.531 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:27:36.539 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\AppData\Local\Temp\testng-eclipse-1914859056\testng-customsuite.xml
+
+11:27:36.555 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+11:27:37.446 [main] ERROR org.testng.internal.Utils - [Error] java.lang.ArrayIndexOutOfBoundsException: Index 3 out of bounds for length 3
+	at utilities.ExcelDataProvidersClass.getLoginDetails(ExcelDataProvidersClass.java:23)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:86)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodNoCheckedException(MethodInvocationHelper.java:54)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeDataProvider(MethodInvocationHelper.java:159)
+	at org.testng.internal.Parameters.handleParameters(Parameters.java:809)
+	at org.testng.internal.Parameters.handleParameters(Parameters.java:734)
+	at org.testng.internal.invokers.ParameterHandler.handleParameters(ParameterHandler.java:72)
+	at org.testng.internal.invokers.ParameterHandler.createParameters(ParameterHandler.java:51)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:949)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+
+11:27:37.612 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@201aa8c1: 102 ms
+11:27:37.629 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@512d4583: 16 ms
+11:27:37.641 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@6a4d7f76: 10 ms
+11:27:37.649 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@48ea2003: 8 ms
+11:27:37.658 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@56de6d6b: 9 ms
+11:27:37.658 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@5972d253: 0 ms
+11:30:57.995 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\logintest.xml
+
+11:34:23.711 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\logintest.xml
+
+11:39:48.569 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\logintest.xml
+
+11:45:43.846 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\logintest.xml
+
+11:49:33.212 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\logintest.xml
+
+11:51:58.385 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\logintest.xml
+
+12:06:02.674 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\logintest.xml
+
+12:06:07.754 [main] INFO  testCase.TC002_LoginDataDrivenTest - ************** Started TC002_LoginDataDrivenTest **************
+12:06:24.547 [main] INFO  testCase.TC002_LoginDataDrivenTest - ************** Started TC002_LoginDataDrivenTest **************
+12:06:41.337 [main] INFO  testCase.TC002_LoginDataDrivenTest - ************** Started TC002_LoginDataDrivenTest **************
+12:06:48.473 [main] INFO  testCase.TC002_LoginDataDrivenTest - ---> test paased
+12:06:48.474 [main] INFO  testCase.TC002_LoginDataDrivenTest - ***************** Finished TC002_LoginDataDrivenTest ***************
+12:06:48.479 [main] INFO  testCase.TC002_LoginDataDrivenTest - ************** Started TC002_LoginDataDrivenTest **************
+12:07:05.081 [main] INFO  testCase.TC002_LoginDataDrivenTest - ************** Started TC002_LoginDataDrivenTest **************
+10:15:37.302 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:15:37.306 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:15:37.308 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:15:37.308 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:15:37.309 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:15:37.309 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:15:37.311 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:15:37.311 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:15:37.318 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+10:15:37.328 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 10 ms.
+10:15:37.329 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:15:37.329 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:15:37.330 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:15:37.330 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:15:37.332 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:15:37.332 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:15:37.335 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:15:37.335 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:15:37.336 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:15:37.336 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:15:37.341 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:15:37.341 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:15:37.341 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:15:37.341 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:15:37.341 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:15:37.342 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:15:37.343 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:15:37.343 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:15:37.343 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:15:37.344 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:15:37.349 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\AppData\Local\Temp\testng-eclipse--764110227\testng-customsuite.xml
+
+10:15:37.373 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+10:15:37.591 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@4ba302e0: 77 ms
+10:15:37.610 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@72ea6193: 19 ms
+10:15:37.622 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@3eeb318f: 12 ms
+10:15:37.633 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@6941827a: 11 ms
+10:15:37.642 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@4189d70b: 9 ms
+10:15:37.643 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@3fa2213: 0 ms
+10:22:27.548 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\grouping.xml
+
+10:22:42.572 [main] INFO  testCase.TC003_LoginTestPropertyFile - ************** Started TC002_LoginDataDrivenTest **************
+10:28:01.990 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\grouping.xml
+
+10:28:06.115 [main] INFO  testCase.TC003_LoginTestPropertyFile - ************** Started TC002_LoginDataDrivenTest **************
+10:40:17.693 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\grouping.xml
+
+10:40:21.334 [main] INFO  testCase.TC003_LoginTestPropertyFile - ************** Started TC002_LoginDataDrivenTest **************
+12:29:27.787 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\grouping.xml
+
+12:35:11.668 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\grouping.xml
+
+12:40:21.136 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\grouping.xml
+
+12:40:24.944 [main] INFO  testCase.TC003_LoginTestPropertyFile - ************** Started TC002_LoginDataDrivenTest **************
+13:22:54.868 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\grouping.xml
+
+13:23:00.114 [main] INFO  testCase.TC003_LoginTestPropertyFile - ************** Started TC002_LoginDataDrivenTest **************
+10:10:48.073 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject2\grouping.xml
+
+10:10:53.903 [main] INFO  testCase.TC003_LoginTestPropertyFile - ************** Started TC002_LoginDataDrivenTest **************
+12:23:58.953 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject3\grouping.xml
+
+12:30:49.408 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject3\grouping.xml
+
+12:49:53.052 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject3\grouping.xml
+
+13:00:20.064 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject3\grouping.xml
+
+13:02:39.283 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject3\grouping.xml
+
+13:04:08.686 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject3\grouping.xml
+
+09:07:07.943 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject3\grouping.xml
+
+09:09:16.939 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject3\grouping.xml
+
+09:09:47.332 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject3\grouping.xml
+
+10:47:38.474 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** started TC001_AccountRegistrationTest1 *****************
+10:47:38.536 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Clicked on my account link
+10:47:38.616 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> clicked on register link
+10:47:40.578 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Providing customer details
+10:47:43.107 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Validate the confirmation message
+10:47:43.109 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** finished TC001_AccountRegistrationTest1 *****************
+10:47:51.696 [TestNG-tests-1] INFO  testCase.TC003_LoginTestPropertyFile - ************** Started TC002_LoginDataDrivenTest **************
+10:48:32.426 [TestNG-tests-2] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** started TC001_AccountRegistrationTest1 *****************
+10:48:32.427 [TestNG-tests-2] INFO  testCase.TC001_AccountRegistrationTest1 - --> Clicked on my account link
+10:48:32.537 [TestNG-tests-2] INFO  testCase.TC001_AccountRegistrationTest1 - --> clicked on register link
+10:48:33.124 [TestNG-tests-2] INFO  testCase.TC001_AccountRegistrationTest1 - --> Providing customer details
+10:48:34.207 [TestNG-tests-2] INFO  testCase.TC001_AccountRegistrationTest1 - --> Validate the confirmation message
+10:48:34.207 [TestNG-tests-2] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** finished TC001_AccountRegistrationTest1 *****************
+10:48:39.819 [TestNG-tests-2] INFO  testCase.TC003_LoginTestPropertyFile - ************** Started TC002_LoginDataDrivenTest **************
+10:52:01.302 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** started TC001_AccountRegistrationTest1 *****************
+10:52:01.352 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Clicked on my account link
+10:52:02.371 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> clicked on register link
+10:52:03.557 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Providing customer details
+10:52:05.099 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Validate the confirmation message
+10:52:05.101 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** finished TC001_AccountRegistrationTest1 *****************
+10:52:09.625 [TestNG-tests-1] INFO  testCase.TC003_LoginTestPropertyFile - ************** Started TC002_LoginDataDrivenTest **************
+10:52:12.475 [TestNG-tests-2] INFO  testCase.TC003_LoginTestPropertyFile - ************** Started TC002_LoginDataDrivenTest **************
+10:52:14.083 [TestNG-tests-1] INFO  testCase.TC003_LoginTestPropertyFile - *************** finished TC003_LoginTestPropertyFile *************
+10:55:18.042 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** started TC001_AccountRegistrationTest1 *****************
+10:55:18.060 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Clicked on my account link
+10:55:18.184 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> clicked on register link
+10:55:18.626 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Providing customer details
+10:55:19.996 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Validate the confirmation message
+10:55:19.998 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** finished TC001_AccountRegistrationTest1 *****************
+10:55:22.197 [TestNG-tests-1] INFO  testCase.TC003_LoginTestPropertyFile - ************** Started TC002_LoginDataDrivenTest **************
+10:55:27.057 [TestNG-tests-1] INFO  testCase.TC003_LoginTestPropertyFile - *************** finished TC003_LoginTestPropertyFile *************
+11:02:49.016 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\AutomationFrameworkProject3\grouping.xml
+
+11:02:52.640 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** started TC001_AccountRegistrationTest1 *****************
+11:02:52.666 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Clicked on my account link
+11:02:52.759 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> clicked on register link
+11:02:53.232 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Providing customer details
+11:02:54.779 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Validate the confirmation message
+11:02:54.781 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** finished TC001_AccountRegistrationTest1 *****************
+11:02:57.277 [TestNG-tests-1] INFO  testCase.TC003_LoginTestPropertyFile - ************** Started TC002_LoginDataDrivenTest **************
+11:03:01.833 [TestNG-tests-1] INFO  testCase.TC003_LoginTestPropertyFile - *************** finished TC003_LoginTestPropertyFile *************
+11:05:29.976 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** started TC001_AccountRegistrationTest1 *****************
+11:05:30.001 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Clicked on my account link
+11:05:30.082 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> clicked on register link
+11:05:31.842 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Providing customer details
+11:05:33.424 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - --> Validate the confirmation message
+11:05:33.428 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest1 - ***************** finished TC001_AccountRegistrationTest1 *****************
+11:05:35.581 [TestNG-tests-1] INFO  testCase.TC003_LoginTestPropertyFile - ************** Started TC002_LoginDataDrivenTest **************
+11:05:40.154 [TestNG-tests-1] INFO  testCase.TC003_LoginTestPropertyFile - *************** finished TC003_LoginTestPropertyFile *************
+11:25:39.741 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\aruna\eclipse-workspace\OpenCartApplication_V001\grouping.xml
+
+11:25:43.387 [TestNG-tests-1] INFO  testCase.TC003_LoginTestPropertyFile - ************** Started TC002_LoginDataDrivenTest **************
+11:25:48.486 [TestNG-tests-1] INFO  testCase.TC003_LoginTestPropertyFile - *************** finished TC003_LoginTestPropertyFile *************
